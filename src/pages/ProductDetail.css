@@ -1,0 +1,94 @@
+.product-detail {
+  padding-top: clamp(2rem, 5vw, 3rem);
+}
+
+.detail-back {
+  display: inline-block;
+  margin-bottom: 1.75rem;
+  color: var(--color-text-muted);
+  font-size: 0.9rem;
+  transition: color 0.2s ease;
+}
+
+.detail-back:hover {
+  color: var(--color-oak);
+}
+
+.detail-grid {
+  display: grid;
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.detail-title {
+  font-size: clamp(2rem, 5vw, 2.75rem);
+  margin-bottom: 0.5rem;
+}
+
+.detail-tagline {
+  color: var(--color-text-muted);
+  font-size: 1.1rem;
+  margin-bottom: 0.75rem;
+}
+
+.detail-price {
+  color: var(--color-oak);
+  font-size: 1.15rem;
+  margin-bottom: 1.25rem;
+}
+
+.detail-desc {
+  color: var(--color-text-muted);
+  max-width: 40ch;
+  margin-bottom: 1.75rem;
+}
+
+.detail-panels {
+  display: grid;
+  gap: 2rem;
+  border-top: 1px solid var(--color-line);
+  padding-top: 2rem;
+}
+
+.detail-panels h2 {
+  font-size: 1.1rem;
+  margin-bottom: 0.85rem;
+  color: var(--color-oak);
+}
+
+.detail-panels ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 0.65rem;
+}
+
+.detail-panels li {
+  color: var(--color-text-muted);
+  padding-left: 1rem;
+  position: relative;
+}
+
+.detail-panels li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.65em;
+  width: 0.4rem;
+  height: 0.4rem;
+  background: var(--color-rust);
+}
+
+@media (min-width: 860px) {
+  .detail-grid {
+    grid-template-columns: 1.15fr 1fr;
+    gap: 3rem;
+    align-items: center;
+  }
+
+  .detail-panels {
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+  }
+}

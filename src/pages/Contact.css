@@ -1,0 +1,56 @@
+.contact-page {
+  padding-top: clamp(2.5rem, 6vw, 4rem);
+}
+
+.contact-head {
+  margin-bottom: 2.5rem;
+  max-width: 36rem;
+}
+
+.contact-channels {
+  display: grid;
+  gap: 0;
+}
+
+.contact-channel {
+  padding-block: 1.75rem;
+  border-top: 1px solid var(--color-line);
+}
+
+.contact-channel:last-child {
+  border-bottom: 1px solid var(--color-line);
+}
+
+.contact-channel h2 {
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.contact-channel p {
+  color: var(--color-text-muted);
+  max-width: 36ch;
+  margin-bottom: 1rem;
+}
+
+.contact-placeholder {
+  color: var(--color-oak) !important;
+  font-family: var(--font-display);
+  letter-spacing: 0.04em;
+}
+
+@media (min-width: 860px) {
+  .contact-channels {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .contact-channel {
+    padding: 1.75rem 1.5rem 1.75rem 0;
+    border-top: 1px solid var(--color-line);
+    border-bottom: 1px solid var(--color-line);
+  }
+
+  .contact-channel + .contact-channel {
+    padding-left: 1.5rem;
+    border-left: 1px solid var(--color-line);
+  }
+}

@@ -1,0 +1,11 @@
+.products-page {
+  padding-top: clamp(2.5rem, 6vw, 4rem);
+}
+
+.products-head {
+  margin-bottom: 1.5rem;
+}
+
+.products-list {
+  display: grid;
+}
