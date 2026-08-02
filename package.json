@@ -5,8 +5,9 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build",
-    "preview": "vite preview"
+    "build": "tsc -b && vite build && node -e \"import('node:fs').then(fs => fs.copyFileSync('dist/index.html','dist/404.html'))\"",
+    "preview": "vite preview",
+    "deploy:gh": "npm run build && npx --yes gh-pages -d dist -b gh-pages"
   },
   "dependencies": {
     "react": "^19.1.0",
